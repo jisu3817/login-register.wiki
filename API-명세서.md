@@ -21,8 +21,8 @@
 
 ```jsx
 {
-	id: String,
-	pasword: String,
+  id: String,
+  pasword: String,
 }
 ```
 
@@ -30,8 +30,8 @@
 
 ```jsx
 {
-	id: "jisu",
-	pasword: "12345"
+  id: "jisu",
+  pasword: "12345"
 }
 ```
 
@@ -47,7 +47,9 @@ Content-type : application/json;
 - 성공
 
 ```jsx
-{ success: true }
+{ 
+  success: true 
+}
 ```
 
 - 실패
@@ -55,14 +57,14 @@ Content-type : application/json;
 ```jsx
 //존재하지 않는 아이디를 입력한 경우
 { 
-	success: false,
-	msg: "존재하지 않는 아이디입니다."
+  success: false,
+  msg: "존재하지 않는 아이디입니다."
 }
 
 //비밀번호가 틀린 경우
 { 
-	success: false,
-	msg: "비밀번호가 틀렸습니다."
+  success: false,
+  msg: "비밀번호가 틀렸습니다."
 }
 ```
 
@@ -80,9 +82,9 @@ Content-type : application/json;
 
 ```jsx
 {
-	id: String,
-	name: String,
-	password: String,
+  id: String,
+  name: String,
+  password: String,
 }
 ```
 
@@ -98,7 +100,7 @@ status
 ```jsx
 
 {
-	success: true, 
+  success: true, 
 }
 ```
 
@@ -107,8 +109,8 @@ status
 ```jsx
 //데이터베이스에 저장되지 못한 경우.
 {
-	success: false,
-	msg: err,
+  success: false,
+  msg: err,
 }
 ```
 ---
@@ -133,7 +135,7 @@ status
 ```jsx
 
 {
-	success: true, 
+  success: true, 
   name: user.id
 }
 ```
@@ -142,7 +144,7 @@ status
 
 ```jsx
 {
-	success: false
+  success: false
 }
 ```
 
@@ -167,6 +169,6 @@ status
 ```jsx
 
 {
-	success: true
+  success: true
 }
 ```
