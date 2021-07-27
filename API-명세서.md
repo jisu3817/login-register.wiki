@@ -1,3 +1,8 @@
+* <a href="#-start-develop">시작</a>
+
+* <a href="#end">끝</a>
+
+---
 
 **로그인 API**
 
@@ -55,3 +60,53 @@ Content-type : application/json;
 	msg: "비밀번호가 틀렸습니다."
 }
 ```
+
+---
+
+**회원가입 API** 
+
+- Request
+
+**URL :** /register
+
+**Method :** POST
+
+**Content-type :** application/json; 
+
+```jsx
+{
+	id: String,
+	name: String,
+	password: String,
+}
+```
+
+- Response
+
+status
+
+> 성공 : 200(OK)
+실패 : 400(Bad Request)
+
+- 성공
+
+```jsx
+
+{
+	success: true, 
+}
+```
+
+- 실패
+
+```jsx
+//데이터베이스에 저장되지 못한 경우.
+{
+	success: false,
+	msg: err,
+}
+```
+
+express-session을 이용한 로그인, 회원가입 
+
+API 구현 프론트와 협업 맛보기
