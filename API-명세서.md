@@ -102,7 +102,37 @@ status
 	msg: err,
 }
 ```
+---
 
-express-session을 이용한 로그인, 회원가입 
+### 로그인 확인 **API**
 
-API 구현 프론트와 협업 맛보기
+- Request
+
+**URL :** /loginCheck
+
+**Method :** GET
+
+- Response
+
+status
+
+> 성공 : 200(OK)
+실패 : 401(Unauthorized)
+
+- 성공
+
+```jsx
+
+{
+	success: true, 
+  name: user.id
+}
+```
+
+- 실패
+
+```jsx
+{
+	success: false
+}
+```
