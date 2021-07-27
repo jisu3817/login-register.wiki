@@ -1,10 +1,10 @@
-* <a href="#-start-develop">로그인</a>
+* <a href="#로그인-API">로그인</a>
 
 * <a href="#end">회원가입</a>
 
 ---
 
-**로그인 API**
+### **로그인 API**
 
 - Request
 
@@ -63,7 +63,7 @@ Content-type : application/json;
 
 ---
 
-**회원가입 API** 
+### **회원가입 API**
 
 - Request
 
