@@ -2,6 +2,8 @@
 
 * <a href="#로그인-API">로그인</a>  
 
+* <a href="#로그아웃-API">로그아웃</a> 
+
 * <a href="#회원가입-API">회원가입</a>  
   
 * <a href="#로그인-확인-API">로그인 확인</a>   
@@ -141,5 +143,30 @@ status
 ```jsx
 {
 	success: false
+}
+```
+
+---
+
+### 로그인 확인 **API**
+
+- Request
+
+**URL :** /logout
+
+**Method :** GET
+
+- Response
+
+status
+
+> 성공 : 200(OK)
+
+- 성공
+
+```jsx
+
+{
+	success: true
 }
 ```
