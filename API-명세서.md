@@ -1,6 +1,6 @@
-* <a href="#-start-develop">시작</a>
+* <a href="#-start-develop">로그인</a>
 
-* <a href="#end">끝</a>
+* <a href="#end">회원가입</a>
 
 ---
 
